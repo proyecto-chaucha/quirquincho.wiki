@@ -7,5 +7,5 @@ Para interactuar simplemente debes enviar un mensaje a
 
 ## Tabla de Contenidos
 
-- [Comando /start](Comando--ayuda) / [Comando /ayuda](Comando--ayuda): Entrega información general de Quirquincho
+- [Comando /ayuda](Comando--ayuda): Entrega información general de Quirquincho
 - [Comando /balance](balance): Entrega información de la dirección de chaucha asignada
