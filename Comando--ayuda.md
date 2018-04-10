@@ -1,4 +1,4 @@
-## Comando /ayuda
+
 Entrega información sobre *Quirquincho* y ayuda general.
 
 ## Keywords
