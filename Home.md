@@ -9,3 +9,4 @@ Para interactuar simplemente debes enviar un mensaje a
 
 - [Comando /ayuda](Comando--ayuda): Entrega información general de Quirquincho
 - [Comando /balance](balance): Entrega información de la dirección de chaucha asignada
+- [Comando /2fa](Comando--2fa): Habilita el envío de chauchas utilizando identificación de dos pasos
