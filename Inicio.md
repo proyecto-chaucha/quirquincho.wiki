@@ -1,2 +1,2 @@
 ## Tabla de Contenido
-[Quirquincho](/quirquincho)
+[Quirquincho](quirquincho)
