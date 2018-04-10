@@ -23,7 +23,8 @@ Se detallarán los casos de uso posibles.
 El usuario invoca al comando `/ayuda` en un chat privado o público.
 
 #### Parámetros
-Ninguno
+Ninguno. 
+Cualquier parámetro entregado debe omitirse.
 
 #### Resultado Esperado
 
