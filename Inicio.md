@@ -1,2 +1,3 @@
-## Tabla de Contenido
-[Quirquincho](quirquincho)
+## Tabla de Contenidos
+
+- [Quirquincho](quirquincho)
