@@ -157,7 +157,8 @@ Solo una versión del parámetro es permitido.
 Para ejecutar el comando el usuario debe entregar el código `otp` generado por la aplicación `2FA`.
 
 #### Cancelar Operación
-La operación puede ser cancelada en cualquier paso al escribir el comando `/cancelar` o `/cancel`
+La operación puede ser cancelada en cualquier paso al escribir uno de los comandos 
+`/cancelar`, `/cancel`, `/end`, `/fin`
 
 Entrega el siguiente mensaje
 
