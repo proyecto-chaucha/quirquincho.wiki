@@ -4,9 +4,10 @@ Entrega información sobre *Quirquincho* y ayuda general.
 ## Keywords
 El comando puede ser activado escribiendo las siguientes palabras claves
 
-- /ayuda
-- /start
-- /help
+- `/ayuda`
+- `/start`
+- `/help`
+- `/h`
 
 ## Parámetros
 El comando no recibe parámetros
