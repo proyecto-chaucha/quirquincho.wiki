@@ -22,7 +22,7 @@ El comando puede recibir los siguientes parámetros
 |❌ :tache: (Unicode: U+274C) | emoji | invoca al comando revoke 
 |ayuda|string| Muestra un texto de ayuda sobre el comando
 |help|string| invoca al comando ayuda.
-|h|string| Muestra un texto de ayuda sobre el comando
+|h|string| invoca al comando ayuda.
 |❓U+2753|emoji| invoca al comando ayuda.
 
 ## Contexto
