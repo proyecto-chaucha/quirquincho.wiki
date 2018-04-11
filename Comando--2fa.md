@@ -173,6 +173,7 @@ Operación cancelada por el usuario.
 ```
 Antes de reiniciar el código debo confirmar que tienes autorización.
 Por favor ingresa los *6* números disponibles en tu aplicación de *2FA*.
+También puedes */cancelar* la operación.
 ````
 
 #### Paso 2 A: Verificación Exitosa
