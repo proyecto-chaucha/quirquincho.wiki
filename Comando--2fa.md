@@ -4,6 +4,7 @@ asegurar de mejor forma las transacciones.
 
 ## Información
 
+[https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm](https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm)
 
 ## Keywords
 El comando puede ser activado escribiendo las siguientes palabras claves
@@ -155,7 +156,7 @@ Solo una versión del parámetro es permitido.
 Para ejecutar el comando el usuario debe entregar el código `otp` generado por la aplicación `2FA`.
 
 ### Cancelar Operación
-La operación puede ser cancelada en cualquier paso al escribir el comando `/cancelar`
+La operación puede ser cancelada en cualquier paso al escribir el comando `/cancelar` o `/cancel`
 
 #### Paso 1: Mensaje de Solicitud
 - El bot solicita 6 números generados en la aplicación 2FA.
