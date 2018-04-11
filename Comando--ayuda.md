@@ -8,6 +8,7 @@ El comando puede ser activado escribiendo las siguientes palabras claves
 - `/start`
 - `/help`
 - `/h`
+- `/?`
 
 ## Parámetros
 El comando no recibe parámetros
