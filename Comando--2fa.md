@@ -21,6 +21,7 @@ El comando puede recibir los siguientes parámetros
 |❌ :tache: (Unicode: U+274C) | emoji | invoca al comando revoke pero utilizando un emoji
 |ayuda|string| Muestra un texto de ayuda sobre el comando
 |help|string| invoca al comando ayuda.
+|❓U+2753|emoji| invoca al comando ayuda.
 
 ## Contexto
 Define si el comandos será activado en chat privados o públicos o ambos.
@@ -195,6 +196,13 @@ Operación cancelada.
 ## CU 5: Invocación Con Parámetros Ayuda
 
 - El bot muestra un mensaje de ayuda
+
+#### Parámetros
+Los parámetros soportados serán los siguientes:
+
+- ayuda
+- help
+- ❓
 
 ```
 Este comando permite habilitar la identificación de 2 pasos.
