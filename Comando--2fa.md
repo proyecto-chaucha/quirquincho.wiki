@@ -159,6 +159,12 @@ Para ejecutar el comando el usuario debe entregar el código `otp` generado por 
 ### Cancelar Operación
 La operación puede ser cancelada en cualquier paso al escribir el comando `/cancelar` o `/cancel`
 
+Entrega el siguiente mensaje
+
+```
+Operación cancelada por el usuario.
+```
+
 #### Paso 1: Mensaje de Solicitud
 - El bot solicita 6 números generados en la aplicación 2FA.
 - Tendrá 3 intentos para ingresar el número. Este número expira cada 30 segundos.
@@ -191,7 +197,7 @@ Intenta nuevamente.
 
 ```
 El número de intentos ha sido alcanzado.
-Operación cancelada.
+Operación cancelada por el sistema.
 ```
 
 ## CU 5: Invocación Con Parámetros Ayuda
