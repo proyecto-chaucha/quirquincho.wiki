@@ -252,4 +252,10 @@ Para eliminar envía el siguiente comando
 - /2fa ❌ 
 ```
 
+## CU 7: Invocación en Modo Público
+Si el usuario invoca el comando en un chat `público` el bot debe entregar el siguiente mensaje
 
+````
+Este comando es para conversaciones en privado.
+Por favor envíame un mensaje privado para comenzar.
+```
