@@ -156,7 +156,7 @@ Solo una versión del parámetro es permitido.
 ### Ejecución Por Pasos
 Para ejecutar el comando el usuario debe entregar el código `otp` generado por la aplicación `2FA`.
 
-### Cancelar Operación
+#### Cancelar Operación
 La operación puede ser cancelada en cualquier paso al escribir el comando `/cancelar` o `/cancel`
 
 Entrega el siguiente mensaje
