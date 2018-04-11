@@ -218,3 +218,29 @@ Para eliminar envía el siguiente comando
 - /2fa ❌ 
 ```
 
+## CU 6: Invocación Con Parámetros Erróneos
+
+- El bot muestra un mensaje de error
+- El bot muestra el mensaje de ayuda del `CU 5`
+
+#### Parámetros
+
+Cualquier parámetro que no este usado en los casos de uso anteriores.
+
+```
+*Parámetros Erróneos*.
+
+Este comando permite habilitar la identificación de 2 pasos.
+Debes instalar una aplicación como [Google Authenticator](https://www.google.com/landing/2step/)
+para obtener un código de 6 números que autorizarán las operaciones y entregarán
+mejor seguridad.
+
+*Importante*: No compartir. Solamente tú debes verlo.
+
+Para eliminar envía el siguiente comando
+
+- /2fa revoke 
+- /2fa ❌ 
+```
+
+
