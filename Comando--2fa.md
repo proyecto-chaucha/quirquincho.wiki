@@ -18,9 +18,11 @@ El comando puede recibir los siguientes parámetros
 |---|---|---|
 |(empty)|null|Invocación sin parámetros.
 |revoke|string|Anula el token generado y crea uno nuevo.
+|x | string| invoca al comando revoke 
 |❌ :tache: (Unicode: U+274C) | emoji | invoca al comando revoke 
 |ayuda|string| Muestra un texto de ayuda sobre el comando
 |help|string| invoca al comando ayuda.
+|h|string| Muestra un texto de ayuda sobre el comando
 |❓U+2753|emoji| invoca al comando ayuda.
 
 ## Contexto
@@ -70,10 +72,11 @@ o hacer click en [este enlace](otpauth://totp/Secure%20App:alice%40google.com?se
 
 *Importante*: No compartir. Solamente tú debes verlo.
 
-Para eliminar envía el siguiente comando
+Para eliminar envía uno de los siguientes comandos
 
 - /2fa revoke 
-- /2fa ❌
+- /2fa ❌ 
+- /2fa x
 ```
 
 ## CU 2: Invocación Sin Parámetros y Con Registros en DB
@@ -100,7 +103,8 @@ o hacer click en [este enlace](otpauth://totp/Secure%20App:alice%40google.com?se
 Para eliminar envía el siguiente comando
 
 - /2fa revoke 
-- /2fa ❌
+- /2fa ❌ 
+- /2fa x
 ```
 
 ## CU 3: Invocación Con Parámetros y Sin Registros en DB
@@ -112,6 +116,7 @@ Los parámetros soportados serán los siguientes:
 
 - revoke
 - ❌
+- x
 
 Se deben eliminar los espacios con función `strip`.
 Solo una versión del parámetro es permitido.
@@ -136,7 +141,8 @@ o hacer click en [este enlace](otpauth://totp/Secure%20App:alice%40google.com?se
 Para eliminar envía el siguiente comando
 
 - /2fa revoke 
-- /2fa ❌
+- /2fa ❌ 
+- /2fa x
 ```
 
 ## CU 4: Invocación Con Parámetros y Con Registros en DB
@@ -148,6 +154,7 @@ Los parámetros soportados serán los siguientes:
 
 - revoke
 - ❌
+- x
 
 Se deben eliminar los espacios con función `strip`.
 Solo una versión del parámetro es permitido.
@@ -211,6 +218,7 @@ Los parámetros soportados serán los siguientes:
 
 - ayuda
 - help
+- h
 - ❓
 
 ```
@@ -225,6 +233,7 @@ Para eliminar envía el siguiente comando
 
 - /2fa revoke 
 - /2fa ❌ 
+- /2fa x
 ```
 
 ## CU 6: Invocación Con Parámetros Erróneos
@@ -250,6 +259,7 @@ Para eliminar envía el siguiente comando
 
 - /2fa revoke 
 - /2fa ❌ 
+- /2fa x
 ```
 
 ## CU 7: Invocación en Modo Público
