@@ -176,6 +176,7 @@ Por favor ingresa los *6* números disponibles en tu aplicación de *2FA*.
 
 - Aumenta el contador de fallos
 - Entrega un mensaje de error
+- Vuelve al Paso 1
 
 ```
 El número ingresado no es válido.
