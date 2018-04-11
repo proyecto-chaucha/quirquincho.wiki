@@ -168,11 +168,11 @@ Antes de reiniciar el código debo confirmar que tienes autorización.
 Por favor ingresa los *6* números disponibles en tu aplicación de *2FA*.
 ````
 
-#### Paso 2: Verificación Exitosa
+#### Paso 2 A: Verificación Exitosa
 - El bot elimina lógicamente el código anterior en la bd
 - El bot ejecuta la acción normal del `CU 1`
 
-#### Paso 2: Verificación Fallida
+#### Paso 2 B: Verificación Fallida
 
 - Aumenta el contador de fallos
 - Entrega un mensaje de error
