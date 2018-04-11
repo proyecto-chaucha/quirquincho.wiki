@@ -18,7 +18,7 @@ El comando puede recibir los siguientes parámetros
 |---|---|---|
 |(empty)|null|Invocación sin parámetros.
 |revoke|string|Anula el token generado y crea uno nuevo.
-|❌ :tache: (Unicode: U+274C) | emoji | invoca al comando revoke pero utilizando un emoji
+|❌ :tache: (Unicode: U+274C) | emoji | invoca al comando revoke 
 |ayuda|string| Muestra un texto de ayuda sobre el comando
 |help|string| invoca al comando ayuda.
 |❓U+2753|emoji| invoca al comando ayuda.
